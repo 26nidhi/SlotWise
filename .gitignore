@@ -1,0 +1,76 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Byte-compiled / optimized files
+*.pyc
+*.pyd
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# ---------------------------
+# FastAPI / Uvicorn / Gunicorn
+# ---------------------------
+# Uvicorn logs
+*.log
+
+# ---------------------------
+# IDE / Editor files
+# ---------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------------------------
+# Build / Packaging
+# ---------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ---------------------------
+# Environment / Config
+# ---------------------------
+.env
+.env.*
+*.env
+*.ini
+*.cfg
+*.toml  # If you don’t want local config committed (optional)
+
+# ---------------------------
+# pytest / coverage
+# ---------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---------------------------
+# Cache
+# ---------------------------
+.cache/
+.mypy_cache/
+.pytype/
+.pyre/
+
+# ---------------------------
+# Database (local)
+# ---------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------------------------
+# S
